@@ -1,6 +1,6 @@
 # nopt-integration-test
 
-TestPyPI-only integration fixture for [nopt](https://github.com/nhairs/nicks-opinionated-python-package-publishing-tool). The `release.yml` workflow is the end-to-end smoke test: it exercises nopt, GitHub Actions, trusted publishing to TestPyPI and GitHub releases. Agents or cross-repository automation can drive test batches and assert successful or expected-failure outcomes. Nopt's own repository owns its regression tests.
+TestPyPI-only integration fixture for [nopt](https://github.com/nhairs/nopt). The `release.yml` workflow is the end-to-end smoke test: it exercises nopt, GitHub Actions, trusted publishing to TestPyPI and GitHub releases. Agents or cross-repository automation can drive test batches and assert successful or expected-failure outcomes. Nopt's own repository owns its regression tests.
 
 Package dependencies and nopt itself come from PyPI; this repository's distributions must only be uploaded to TestPyPI.
 

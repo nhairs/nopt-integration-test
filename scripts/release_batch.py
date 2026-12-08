@@ -22,7 +22,7 @@ from zipfile import BadZipFile, ZipFile
 
 REPO = "nhairs/nopt-integration-test"
 REMOTE = f"https://github.com/{REPO}.git"
-NOPT = "https://github.com/nhairs/nicks-opinionated-python-package-publishing-tool"
+NOPT = "https://github.com/nhairs/nopt"
 DIST = "nopt-integration-test-nhairs-test"
 TESTPYPI = "https://test.pypi.org"
 WORKFLOW = ".github/workflows/release.yml"
